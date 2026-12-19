@@ -1,0 +1,309 @@
+[
+  {
+    "hs10": "1404902000",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1404902000_2020_all.json"
+    ],
+    "selected_rows": 149
+  },
+  {
+    "hs10": "1404902000",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1404902000_2021_all.json"
+    ],
+    "selected_rows": 29
+  },
+  {
+    "hs10": "1404902000",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1404902000_2022_all.json"
+    ],
+    "selected_rows": 160
+  },
+  {
+    "hs10": "1404902000",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1404902000_2023_all.json"
+    ],
+    "selected_rows": 25
+  },
+  {
+    "hs10": "1404902000",
+    "year": 2024,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1404902000_2024_all.json"
+    ],
+    "selected_rows": 134
+  },
+  {
+    "hs10": "1302391000",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1302391000_2020_all.json"
+    ],
+    "selected_rows": 199
+  },
+  {
+    "hs10": "1302391000",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1302391000_2021_all.json"
+    ],
+    "selected_rows": 42
+  },
+  {
+    "hs10": "1302391000",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1302391000_2022_all.json"
+    ],
+    "selected_rows": 164
+  },
+  {
+    "hs10": "1302391000",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1302391000_2023_all.json"
+    ],
+    "selected_rows": 38
+  },
+  {
+    "hs10": "1302391000",
+    "year": 2024,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1302391000_2024_all.json"
+    ],
+    "selected_rows": 216
+  },
+  {
+    "hs10": "0511991000",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0511991000_2020_all.json"
+    ],
+    "selected_rows": 14
+  },
+  {
+    "hs10": "0511991000",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0511991000_2021_all.json"
+    ],
+    "selected_rows": 10
+  },
+  {
+    "hs10": "0511991000",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0511991000_2022_all.json"
+    ],
+    "selected_rows": 20
+  },
+  {
+    "hs10": "0511991000",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0511991000_2023_all.json"
+    ],
+    "selected_rows": 8
+  },
+  {
+    "hs10": "0511991000",
+    "year": 2024,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0511991000_2024_all.json"
+    ],
+    "selected_rows": 14
+  },
+  {
+    "hs10": "3203002100",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/3203002100_2020_all.json"
+    ],
+    "selected_rows": 363
+  },
+  {
+    "hs10": "3203002100",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/3203002100_2021_all.json"
+    ],
+    "selected_rows": 61
+  },
+  {
+    "hs10": "3203002100",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/3203002100_2022_all.json"
+    ],
+    "selected_rows": 362
+  },
+  {
+    "hs10": "3203002100",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/3203002100_2023_all.json"
+    ],
+    "selected_rows": 66
+  },
+  {
+    "hs10": "3203002100",
+    "year": 2024,
+    "state": "available",
+    "method": "disjoint_partner_partitions",
+    "selected_files": [
+      "data/raw/comtrade/3203002100_2024_partners_00.json",
+      "data/raw/comtrade/3203002100_2024_partners_01.json",
+      "data/raw/comtrade/3203002100_2024_partners_02.json",
+      "data/raw/comtrade/3203002100_2024_partners_03.json",
+      "data/raw/comtrade/3203002100_2024_partners_04.json",
+      "data/raw/comtrade/3203002100_2024_partners_05.json",
+      "data/raw/comtrade/3203002100_2024_partners_06.json",
+      "data/raw/comtrade/3203002100_2024_partners_07.json"
+    ],
+    "selected_rows": 505
+  },
+  {
+    "hs10": "1106201000",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1106201000_2020_all.json"
+    ],
+    "selected_rows": 323
+  },
+  {
+    "hs10": "1106201000",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1106201000_2021_all.json"
+    ],
+    "selected_rows": 61
+  },
+  {
+    "hs10": "1106201000",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1106201000_2022_all.json"
+    ],
+    "selected_rows": 309
+  },
+  {
+    "hs10": "1106201000",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1106201000_2023_all.json"
+    ],
+    "selected_rows": 62
+  },
+  {
+    "hs10": "1106201000",
+    "year": 2024,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/1106201000_2024_all.json"
+    ],
+    "selected_rows": 441
+  },
+  {
+    "hs10": "0806100000",
+    "year": 2020,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0806100000_2020_all.json"
+    ],
+    "selected_rows": 280
+  },
+  {
+    "hs10": "0806100000",
+    "year": 2021,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0806100000_2021_all.json"
+    ],
+    "selected_rows": 58
+  },
+  {
+    "hs10": "0806100000",
+    "year": 2022,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0806100000_2022_all.json"
+    ],
+    "selected_rows": 322
+  },
+  {
+    "hs10": "0806100000",
+    "year": 2023,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0806100000_2023_all.json"
+    ],
+    "selected_rows": 55
+  },
+  {
+    "hs10": "0806100000",
+    "year": 2024,
+    "state": "available",
+    "method": "single_below_cap",
+    "selected_files": [
+      "data/raw/comtrade/0806100000_2024_all.json"
+    ],
+    "selected_rows": 339
+  }
+]
